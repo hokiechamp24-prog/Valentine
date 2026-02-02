@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Be My Valentine?</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: 'Georgia', serif;
+      background: #fff9fb;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 32px;
+      color: #d147a3;
+      margin-bottom: 30px;
+    }
+    .btn {
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #yes {
+      background: #ff69b4;
+      color: white;
+    }
+    #no {
+      background: #ccc;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <h1>Skittle, will you be my Valentine? 💖</h1>
+  <button id="yes" onclick="sayYes()">Yes!</button>
+  <button id="no" onmouseover="moveNo()">No</button>
+
+  <script>
+    function sayYes() {
+      document.body.innerHTML = `
+        <div style="max-width:800px; margin:0 auto; padding:20px; font-family:'Georgia', serif; color:#5a5a5a; line-height:1.6;">
+          <h2 style="color:#d147a3; font-style:italic;">My Skittle,</h2>
+          <p>Three years ago, I found my person without even knowing I was looking. You became my comfort, my happiness, and my home. Loving you has been the easiest and most beautiful thing I have ever done.</p>
+          <p>I love every part of you. Your heart, your laugh, your softness, the way you care so deeply. I love the way we grew up together, getting food every Friday after school, being little fatties, thinking the world was simple because we had each other. Those moments still live in my heart, and so do you.</p>
+          <p>You have seen every version of me and loved me through all of them. Because of you, I am better. Because of you, love feels safe and real.</p>
+          <p>On Valentine’s Day and on our three year anniversary, I just want you to know this. I choose you. Always. In every moment. In every future I dream of.</p>
+          
+          <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap:12px; margin-top:30px;">
+            <img src="https://i.postimg.cc/660HyC0g/IMG-6962.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/htJMy6qH/IMG-6961.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/0yLnLnkJ/IMG-6960.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/9F0B0KzG/IMG-6958.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/9FDGC9NT/IMG-6957.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/3Jz2Rws3/IMG-6956.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/7Z70Tk40/IMG-6955.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/Nf2rWc5x/IMG-6954.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/DwVbhMGw/IMG-6953.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <img src="https://i.postimg.cc/QMh99K0L/IMG-6951.jpg" style="width:100%; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+          </div>
+        </div>
+      `;
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById('no');
+      const maxX = window.innerWidth - 100;
+      const maxY = window.innerHeight - 50;
+      const x = Math.random() * maxX;
+      const y = Math.random() * maxY;
+      noBtn.style.left = x + 'px';
+      noBtn.style.top = y + 'px';
+    }
+  </script>
+</body>
+</html>
